@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "ADHD Buddy",
+    "slug": "adhd-buddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#EEF4F8"
+    }
+  }
+}
